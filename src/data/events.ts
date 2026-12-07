@@ -56,7 +56,7 @@ export const events: Event[] = [
         time: '12:15 - 12:30',
         title: 'Hva slags sjef trenger vi når alle kan bygge?',
         description:
-          'Julemøtet spør hvor vibekoden fra sjefen skal kjøre. Denne lyntalen snur på spørsmålet: hva slags sjef trenger vi når alle plutselig kan bygge? En tjenestedesigner presenterer fem ledere vi trenger. Inkludert 5 minutter til spørsmål og diskusjon.',
+          'Julemøtet spør hvor vibekoden fra sjefen skal kjøre. Denne lyntalen snur på spørsmålet: hva slags sjef trenger vi når alle plutselig kan bygge? Hans er tjenestedesigner i Digitaliseringsetaten i Oslo kommune og presenterer fem typer ledere vi trenger. Inkludert 5 minutter til spørsmål og diskusjon.',
         speakers: [
           {
             name: 'Hans Comtet',
@@ -81,7 +81,7 @@ export const events: Event[] = [
       },
       {
         time: '12:50 - 13:10',
-        title: 'GadgetOS: et eksperiment med en plattform for vibekoding',
+        title: 'GadgetOS: et plattformeksperiment for vibekoding',
         description: 'Inkludert 5 minutter til spørsmål og diskusjon.',
         speakers: [
           {
