@@ -39,10 +39,10 @@ export const events: Event[] = [
     ],
     schedule: [
       {
-        time: '12:00 - 12:10',
-        title: 'Velkommen og rammesetting',
+        time: '12:00 - 12:15',
+        title: 'Velkommen: Hvor skal vibekoden fra sjefen kjøre?',
         description:
-          'Kort intro til temaet, kaffe/gløgg og gjennomgang av dagens program.',
+          'Velkommen, gjennomgang av dagens program og en kort innledning til temaet.',
         speakers: [
           {
             name: 'Hans Kristian Flaatten',
@@ -50,38 +50,67 @@ export const events: Event[] = [
             url: 'https://offentlig-paas-no.slack.com/team/U7DQV0KUY',
           },
         ],
-        type: ItemType.Info,
+        type: ItemType.Talk,
       },
       {
-        time: '12:10 - 12:25',
-        title: 'TBA: Lyntale #1',
+        time: '12:15 - 12:25',
+        title: 'Hva slags sjef trenger vi når alle kan bygge?',
         description:
-          'Ledig plass! Har du erfaringer med KI i plattformteamet eller nye behov fra utviklerne? Ta kontakt på Slack.',
+          'Julemøtet spør hvor vibekoden fra sjefen skal kjøre. Denne lyntalen snur på spørsmålet: hva slags sjef trenger vi når alle plutselig kan bygge? En tjenestedesigner presenterer fem ledere vi trenger.',
+        speakers: [
+          {
+            name: 'Hans Comtet',
+            org: 'Oslo kommune',
+            url: 'https://offentlig-paas-no.slack.com/team/U0CMA68F0FP',
+          },
+        ],
         type: ItemType.Talk,
       },
       {
         time: '12:25 - 12:40',
-        title: 'TBA: Lyntale #2',
-        description:
-          'Ledig plass! Korte demoer, ærlige erfaringer eller ubesvarte problemstillinger er hjertelig velkomne.',
+        title: 'Sikre analyserom',
+        speakers: [
+          {
+            name: 'Torbjørn Lindahl',
+            org: 'FHI',
+            url: 'https://offentlig-paas-no.slack.com/team/U08V0QCBN4Q',
+          },
+        ],
         type: ItemType.Talk,
       },
       {
         time: '12:40 - 12:55',
-        title: 'TBA: Lyntale #3',
-        description:
-          'Ledig plass! Hvor kjører vibekoden hos dere – eller hvordan planlegger dere å håndtere det?',
+        title: 'GadgetOS: et eksperiment med en plattform for vibekoding',
+        speakers: [
+          {
+            name: 'Sondre Engebraten',
+            org: 'Oslo kommune',
+            url: 'https://offentlig-paas-no.slack.com/team/U05AWG3E2F6',
+          },
+        ],
         type: ItemType.Talk,
       },
       {
-        time: '12:55 - 13:05',
+        time: '12:55 - 13:10',
+        title: 'TBA: Lyntale fra Statnett',
+        speakers: [
+          {
+            name: 'Dennis Chi',
+            org: 'Statnett',
+            url: 'https://offentlig-paas-no.slack.com/team/U0CEMDY02HW',
+          },
+        ],
+        type: ItemType.Talk,
+      },
+      {
+        time: '13:10 - 13:15',
         title: 'Beinstrekk',
         description:
           'Kort pause for påfyll i koppen før vi går inn i diskusjonsdelen.',
         type: ItemType.Break,
       },
       {
-        time: '13:05 - 13:55',
+        time: '13:15 - 13:55',
         title: 'Åpen diskusjon og erfaringsutveksling',
         description:
           'Ufiltrert diskusjon i plenum (eller grupper ved mange deltakere) under Chatham House Rule. Vi tar utgangspunkt i innleggene og spørsmålene fra deltakerne.',
