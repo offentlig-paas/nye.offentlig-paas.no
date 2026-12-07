@@ -54,6 +54,19 @@ export const events: Event[] = [
       },
       {
         time: '12:15 - 12:30',
+        title: 'Sandkasser for KI i Skatteetaten',
+        description:
+          'Hvorfor Skatteetaten trenger sandkasser for KI, og hvordan de bygger dem. Inkludert 5 minutter til spørsmål og diskusjon.',
+        speakers: [
+          {
+            name: 'Joachim Haagen Skeie',
+            org: 'Skatteetaten',
+          },
+        ],
+        type: ItemType.Talk,
+      },
+      {
+        time: '12:30 - 12:45',
         title: 'Hva slags sjef trenger vi når alle kan bygge?',
         description:
           'Julemøtet spør hvor vibekoden fra sjefen skal kjøre. Denne lyntalen snur på spørsmålet: hva slags sjef trenger vi når alle plutselig kan bygge? Hans er tjenestedesigner i Digitaliseringsetaten i Oslo kommune og presenterer fem typer ledere vi trenger. Inkludert 5 minutter til spørsmål og diskusjon.',
@@ -67,7 +80,7 @@ export const events: Event[] = [
         type: ItemType.Talk,
       },
       {
-        time: '12:30 - 12:50',
+        time: '12:45 - 13:05',
         title: 'Sikre analyserom',
         description: 'Inkludert 5 minutter til spørsmål og diskusjon.',
         speakers: [
@@ -80,7 +93,7 @@ export const events: Event[] = [
         type: ItemType.Talk,
       },
       {
-        time: '12:50 - 13:10',
+        time: '13:05 - 13:25',
         title: 'GadgetOS: et plattformeksperiment for vibekoding',
         description: 'Inkludert 5 minutter til spørsmål og diskusjon.',
         speakers: [
@@ -93,7 +106,7 @@ export const events: Event[] = [
         type: ItemType.Talk,
       },
       {
-        time: '13:10 - 13:30',
+        time: '13:25 - 13:45',
         title: 'TBA: Lyntale fra Statnett',
         description: 'Inkludert 5 minutter til spørsmål og diskusjon.',
         speakers: [
@@ -106,14 +119,14 @@ export const events: Event[] = [
         type: ItemType.Talk,
       },
       {
-        time: '13:30 - 13:35',
+        time: '13:45 - 13:50',
         title: 'Beinstrekk',
         description:
           'Kort pause for påfyll i koppen før vi går inn i diskusjonsdelen.',
         type: ItemType.Break,
       },
       {
-        time: '13:35 - 13:55',
+        time: '13:50 - 13:55',
         title: 'Åpen diskusjon og erfaringsutveksling',
         description:
           'Ufiltrert diskusjon i plenum (eller grupper ved mange deltakere) under Chatham House Rule. Vi tar utgangspunkt i innleggene og spørsmålene fra deltakerne.',
