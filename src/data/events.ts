@@ -53,10 +53,10 @@ export const events: Event[] = [
         type: ItemType.Talk,
       },
       {
-        time: '12:15 - 12:25',
+        time: '12:15 - 12:30',
         title: 'Hva slags sjef trenger vi når alle kan bygge?',
         description:
-          'Julemøtet spør hvor vibekoden fra sjefen skal kjøre. Denne lyntalen snur på spørsmålet: hva slags sjef trenger vi når alle plutselig kan bygge? En tjenestedesigner presenterer fem ledere vi trenger.',
+          'Julemøtet spør hvor vibekoden fra sjefen skal kjøre. Denne lyntalen snur på spørsmålet: hva slags sjef trenger vi når alle plutselig kan bygge? En tjenestedesigner presenterer fem ledere vi trenger. Inkludert 5 minutter til spørsmål og diskusjon.',
         speakers: [
           {
             name: 'Hans Comtet',
@@ -67,8 +67,9 @@ export const events: Event[] = [
         type: ItemType.Talk,
       },
       {
-        time: '12:25 - 12:40',
+        time: '12:30 - 12:50',
         title: 'Sikre analyserom',
+        description: 'Inkludert 5 minutter til spørsmål og diskusjon.',
         speakers: [
           {
             name: 'Torbjørn Lindahl',
@@ -79,8 +80,9 @@ export const events: Event[] = [
         type: ItemType.Talk,
       },
       {
-        time: '12:40 - 12:55',
+        time: '12:50 - 13:10',
         title: 'GadgetOS: et eksperiment med en plattform for vibekoding',
+        description: 'Inkludert 5 minutter til spørsmål og diskusjon.',
         speakers: [
           {
             name: 'Sondre Engebraten',
@@ -91,8 +93,9 @@ export const events: Event[] = [
         type: ItemType.Talk,
       },
       {
-        time: '12:55 - 13:10',
+        time: '13:10 - 13:30',
         title: 'TBA: Lyntale fra Statnett',
+        description: 'Inkludert 5 minutter til spørsmål og diskusjon.',
         speakers: [
           {
             name: 'Dennis Chi',
@@ -103,14 +106,14 @@ export const events: Event[] = [
         type: ItemType.Talk,
       },
       {
-        time: '13:10 - 13:15',
+        time: '13:30 - 13:35',
         title: 'Beinstrekk',
         description:
           'Kort pause for påfyll i koppen før vi går inn i diskusjonsdelen.',
         type: ItemType.Break,
       },
       {
-        time: '13:15 - 13:55',
+        time: '13:35 - 13:55',
         title: 'Åpen diskusjon og erfaringsutveksling',
         description:
           'Ufiltrert diskusjon i plenum (eller grupper ved mange deltakere) under Chatham House Rule. Vi tar utgangspunkt i innleggene og spørsmålene fra deltakerne.',
