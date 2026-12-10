@@ -13,6 +13,18 @@ const findBySurvey = vi.fn(async () => [
 ])
 
 vi.mock('@/auth', () => ({ auth: vi.fn() }))
+// No real survey is in pilot, so the platforms wave stands in as one.
+vi.mock('@/data/surveys', async importOriginal => {
+  const { surveys } = await importOriginal<typeof import('@/data/surveys')>()
+  const { SurveyStatus } = await import('@/lib/surveys/types')
+  return {
+    surveys: surveys.map(s =>
+      s.slug === 'state-of-platforms-2027'
+        ? { ...s, status: SurveyStatus.Pilot }
+        : s
+    ),
+  }
+})
 vi.mock('@/domains/survey-response/repository', () => ({
   SurveyResponseRepository: vi.fn(function () {
     return {

@@ -82,7 +82,7 @@ describe('Research Helpers', () => {
         'surveySlug' in survey ? [survey.surveySlug] : []
       )
       expect(slugs).toContain('ai-agents-2027')
-      expect(slugs).not.toContain('state-of-platforms-2027') // pilot
+      expect(slugs).toContain('state-of-platforms-2027')
       const agents = open.find(
         ({ survey }) =>
           'surveySlug' in survey && survey.surveySlug === 'ai-agents-2027'

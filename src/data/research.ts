@@ -126,11 +126,13 @@ export const researchProjects: ResearchProject[] = [
       {
         name: 'Wave 3',
         year: 2027,
-        status: ResearchStatus.Planning,
+        status: ResearchStatus.DataCollection,
         description:
-          'Tredje runde er under planlegging og er ikke åpen for svar ennå. Kjernespørsmålene er de samme som i 2024 og 2026. En ny del spør hvordan plattformteamene legger til rette for KI og KI-kodeagenter. Skjemaet testes før det åpnes.',
+          'Tredje runde er åpen for svar. Kjernespørsmålene er de samme som i 2024 og 2026. En ny del spør hvordan plattformteamene legger til rette for KI og KI-kodeagenter.',
         ethics: {
           ...associationEthics,
+          siktAssessment:
+            'Ikke meldepliktig til Sikt. Svarene publiseres bare anonymisert eller sammenstilt, og e-postadresser lagres adskilt og slettes etter fastsatt frist.',
           publication:
             'Vi publiserer bare samlede resultater. Vi publiserer ikke svar fra enkeltorganisasjoner. Svaralternativer som færre enn tre har valgt, rapporteres som «under 3».',
           anonymization:
@@ -177,7 +179,7 @@ export const researchProjects: ResearchProject[] = [
       {
         surveySlug: stateOfPlatforms2027.slug,
         waveName: 'Wave 3',
-        description: 'Under planlegging. Ikke åpen for svar ennå.',
+        description: 'Åpen for svar.',
       },
     ],
     datasets: [

@@ -12,7 +12,6 @@ export const metadata = {
     title: article.title,
     description: article.description,
   },
-  robots: { index: false },
 }
 
 export default function Page() {

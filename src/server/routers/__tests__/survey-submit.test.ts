@@ -2,6 +2,18 @@ import { vi } from 'vitest'
 import { TRPCError } from '@trpc/server'
 
 vi.mock('@/auth', () => ({ auth: vi.fn() }))
+// No real survey is in pilot, so the platforms wave stands in as one.
+vi.mock('@/data/surveys', async importOriginal => {
+  const { surveys } = await importOriginal<typeof import('@/data/surveys')>()
+  const { SurveyStatus } = await import('@/lib/surveys/types')
+  return {
+    surveys: surveys.map(s =>
+      s.slug === 'state-of-platforms-2027'
+        ? { ...s, status: SurveyStatus.Pilot }
+        : s
+    ),
+  }
+})
 vi.mock('@/domains/survey-response/service', () => ({
   surveyResponseService: { submitResponse: vi.fn() },
 }))
@@ -29,7 +41,7 @@ const submit = (surveySlug: string, pilotToken?: string) =>
   })
 
 describe('survey.submit', () => {
-  it.each(['state-of-platforms-2027', 'ai-agents-2026'])(
+  it.each(['ai-agents-2026'])(
     'rejects %s because it is not open',
     async slug => {
       await expect(submit(slug)).rejects.toMatchObject({
