@@ -41,15 +41,14 @@ describe('getSurveyForProject', () => {
     )
   })
 
-  it('never returns a draft or pilot for the public form', () => {
-    expect(getSurveyForProject('state-of-platforms', 'form')).toBeUndefined()
-    expect(getSurveyForProject('state-of-platforms', 'results')).toBeUndefined()
-  })
-
-  it('returns the pilot survey only when asked for it', () => {
-    expect(getSurveyForProject('state-of-platforms', 'pilot')?.slug).toBe(
+  it('returns the open platforms wave for the public form', () => {
+    expect(getSurveyForProject('state-of-platforms', 'form')?.slug).toBe(
       'state-of-platforms-2027'
     )
+  })
+
+  it('returns no pilot survey when none is in pilot', () => {
+    expect(getSurveyForProject('state-of-platforms', 'pilot')).toBeUndefined()
     expect(getSurveyForProject('state-of-ai-agents', 'pilot')).toBeUndefined()
   })
 

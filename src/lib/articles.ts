@@ -5,6 +5,7 @@ import { article as arsberetning2024 } from '@/app/artikkel/arsberetning-2024/ar
 import { article as fagdagDataplattform } from '@/app/artikkel/fagdag-dataplattform-mai-2024/article'
 import { article as kiErfaringsdeling2026 } from '@/app/artikkel/ki-kodeagenter-erfaringsdeling-mai-2026/article'
 import { article as plattformmodenhet2024 } from '@/app/artikkel/plattformmodenhet-2024/article'
+import { article as plattformundersokelse2027 } from '@/app/artikkel/plattformundersokelse-2027/article'
 import { article as plattformmodenhetUndersokelse2025 } from '@/app/artikkel/plattformmodenhet-undersokelse-2025/article'
 import { article as stateOfPlatforms2024 } from '@/app/artikkel/state-of-platforms-2024/article'
 import { article as stateOfPlatforms2026 } from '@/app/artikkel/state-of-platforms-2026/article'
@@ -29,6 +30,10 @@ const allArticles: ArticleWithSlug[] = [
   {
     ...kiKodeagenterUndersokelse2027,
     slug: 'ki-kodeagenter-undersokelse-2027',
+  },
+  {
+    ...plattformundersokelse2027,
+    slug: 'plattformundersokelse-2027',
   },
   { ...arsberetning2024, slug: 'arsberetning-2024' },
   { ...fagdagDataplattform, slug: 'fagdag-dataplattform-mai-2024' },
