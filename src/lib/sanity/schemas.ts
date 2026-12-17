@@ -250,7 +250,7 @@ const talkAttachmentSchema = defineType({
       type: 'file',
       description: 'Upload a file directly to Sanity',
       options: {
-        accept: '.pdf,.pptx,.ppt,.key,.odp,.zip',
+        accept: '.pdf,.pptx,.ppt,.key,.odp,.zip,.html,.htm',
       },
     },
     {
