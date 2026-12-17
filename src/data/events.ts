@@ -107,13 +107,14 @@ export const events: Event[] = [
       },
       {
         time: '13:25 - 13:45',
-        title: 'TBA: Lyntale fra Statnett',
-        description: 'Inkludert 5 minutter til spørsmål og diskusjon.',
+        title: 'nav-fleet: trygge KI-agenter i Nav',
+        description:
+          'Et overblikk over nav-fleet, Navs arbeid med en felles plattform for KI-agenter. I stedet for at hvert team bygger sin egen løsning for identitet, tilgang til verktøy, isolert kjøring og sporing, samler plattformen dette som felles byggeklosser. Inkludert 5 minutter til spørsmål og diskusjon.',
         speakers: [
           {
-            name: 'Dennis Chi',
-            org: 'Statnett',
-            url: 'https://offentlig-paas-no.slack.com/team/U0CEMDY02HW',
+            name: 'Hans Kristian Flaatten',
+            org: 'Nav',
+            url: 'https://offentlig-paas-no.slack.com/team/U7DQV0KUY',
           },
         ],
         type: ItemType.Talk,
